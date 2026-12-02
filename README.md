@@ -69,6 +69,14 @@ Everything lives in the `<script>` at the top of `index.html`, sourced from the 
 
 **Android:** Open the link in **Chrome** → tap the **three dots** → **Add to Home screen** (or **Install app**).
 
+## Sharing it with neighbors
+
+The app went out to the neighborhood through our community Slack group with a one-page flyer. Neighbors scan the QR code, type their street and add the app to their home screen in under a minute.
+
+<img src="flyer/township-connect-flyer.png" alt="Flyer: Never miss trash day again, with a QR code and three steps to add the app" width="420">
+
+Download: [flyer image (PNG)](flyer/township-connect-flyer.png) · [print version (PDF)](flyer/township-connect-flyer.pdf)
+
 ## Built with
 
 Plain HTML, CSS and JavaScript in a single file. No frameworks, no tracking, no cookies, no data leaves the phone. Hosted free on GitHub Pages.
