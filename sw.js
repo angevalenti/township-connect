@@ -1,5 +1,5 @@
 // Keeps Township Connect working offline. Bump VERSION whenever you change any file.
-const VERSION = "tc-2026-12-01";
+const VERSION = "tc-2026-12-01b";
 const FILES = ["./", "index.html", "manifest.webmanifest",
   "fonts/atkinson-hyperlegible-latin-400-normal.woff2", "fonts/atkinson-hyperlegible-latin-700-normal.woff2",
   "fonts/bricolage-grotesque-latin-700-normal.woff2", "fonts/bricolage-grotesque-latin-800-normal.woff2",
